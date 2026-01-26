@@ -636,6 +636,7 @@ button {
 button:hover {
   background-color: #ffffff;
   cursor: pointer;
+  color: black;
 }
 
 /* responsiveness */
