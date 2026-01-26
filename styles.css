@@ -625,14 +625,15 @@ body {
   gap: 15px;
 }
 
-/* button {
+button {
   font-size: 14px;
   padding: 6px;
   border: 1px solid;
-} */
+  background-color: #cecece;
+} 
 
 button:hover {
-  background-color: #cecece;
+  background-color: #ffffff;
   cursor: pointer;
 }
 
