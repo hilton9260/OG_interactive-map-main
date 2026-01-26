@@ -630,6 +630,7 @@ button {
   padding: 6px;
   border: 1px solid;
   background-color: #cecece;
+  color: black;
 } 
 
 button:hover {
